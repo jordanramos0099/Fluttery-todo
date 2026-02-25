@@ -48,7 +48,7 @@ $ flutter packages get
 $ flutter run
 ```
 
-## Download
+## Download this
 
 You can [download](https://play.google.com/store/apps/details?id=com.queenstech.todo) the latest installable version of Todo for Android.
 
