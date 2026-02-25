@@ -36,7 +36,7 @@ To clone and run this application, you'll need [Git](https://git-scm.com) and [F
 
 ```bash
 # Clone this repository
-$ git clone https://github.com/sabinbajracharya/fluttery-todo.git
+$ git clone https://github.com/jordanramos0099/Fluttery-todo.git
 
 # Go into the repository
 $ cd fluttery-todo
@@ -63,8 +63,4 @@ You can [download](https://play.google.com/store/apps/details?id=com.queenstech.
 
 MIT
 
----
-
-> GitHub [@sabinbajracharya](https://github.com/sabinbajracharya) &nbsp;&middot;&nbsp;
-> Instagram [@er_sabin](https://www.instagram.com/er_sabin/)
 
